@@ -174,7 +174,7 @@ Distribuído sob a licença Creative Commons Attribution 4.0 (CC BY 4.0). Texto 
 ```txt
 Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2026 Pedro Henrique Ribeiro de Andrade
+Copyright (c) 2026 Pedro Henrique Rocha de Andrade
 
 Este trabalho esta licenciado sob a Licenca Creative Commons Atribuicao 4.0
 Internacional. Voce e livre para compartilhar e adaptar o material, para

@@ -5,7 +5,7 @@
 ---
 
 ## 1. Visão Geral
-- **Repositório:** `pedroiff0/cv` (`~/Repositorios/pessoal/cv`).
+- **Repositório:** `pedroiff0/cv` (`~/Repositorios/01-projetos/profissional/cv`).
 - **Propósito:** Currículo profissional multilíngue (Português, Inglês, Francês, Espanhol) gerado em LaTeX utilizando a classe AltaCV e LuaLaTeX + Biber.
 - **Sincronização:** Alterações em uma língua devem ser propagadas consistentemente para as demais versões.
 
